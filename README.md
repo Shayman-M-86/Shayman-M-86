@@ -37,9 +37,9 @@ Running **In Shot Media** taught me to connect creative decisions with real requ
 ### 💡 Current FlowForm ideas
 
 <p align="center">
+  <a href="https://www.notion.so/42b1cb8e623881238b03de2831b2c249" title="Open idea in Notion"><img src="assets/ideas/idea-399cb4ecdeb64722.webp" width="250" alt="I wanted post-quantum encryption, so I stopped encrypting answers one by one: Hybrid HPKE made the cost of per-answer encryption hard to ignore, so I redesigned FlowForm saves around one encrypted session snapshot."/></a>
   <a href="https://www.notion.so/4281cb8e6238813f8805f81263378971" title="Open idea in Notion"><img src="assets/ideas/idea-142af886d02c9c12.webp" width="250" alt="Stateless survey submissions and bulk answer decryption: Generate session keys and signed question tokens once, save each answer directly to a secret-derived address, and reconstruct all responses for bulk decryption from core-stored recovery material."/></a>
   <a href="https://www.notion.so/4251cb8e6238814db1dbcf831e3f3039" title="Open idea in Notion"><img src="assets/ideas/idea-bd7a6e194ee50022.webp" width="250" alt="Survey-scoped asymmetric key hierarchies and cryptographic privilege separation: Separate survey encryption, historical linkage and submission-level key material to enable restricted recovery and horizontally scalable writes."/></a>
-  <a href="https://www.notion.so/4251cb8e623881f5aa60d80fb3a397e7" title="Open idea in Notion"><img src="assets/ideas/idea-d5d8403911ccf868.webp" width="250" alt="Asymmetric session linkage and deterministic answer addressing: Use survey-level asymmetric linkage and key wrapping with encrypted session capabilities and deterministic answer addresses to simplify frequent writes while preserving efficient bulk recovery."/></a>
 </p>
 <!-- FLOWFORM_IDEAS:END -->
 
